@@ -1,0 +1,502 @@
+{
+  "accessors": [
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1757,
+      "max": [
+        102.12716674804688,
+        425.32916259765625,
+        100.01148223876953
+      ],
+      "min": [
+        -102.38719940185547,
+        207.6266326904297,
+        -100.44123840332031
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 21084,
+      "componentType": 5126,
+      "count": 1757,
+      "max": [
+        0.9997183084487915,
+        0.9999520182609558,
+        0.99930739402771
+      ],
+      "min": [
+        -0.9961626529693604,
+        -0.4796772003173828,
+        -0.9991111159324646
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1757,
+      "max": [
+        0.999902606010437,
+        0.9956477284431458,
+        0.9996142387390137,
+        1.0
+      ],
+      "min": [
+        -0.9994704127311707,
+        -0.9553127884864807,
+        -0.9992172718048096,
+        1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1757,
+      "max": [
+        0.9102688431739807,
+        0.9780770540237427
+      ],
+      "min": [
+        0.08998972177505493,
+        0.13796260952949524
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 14056,
+      "componentType": 5126,
+      "count": 1757,
+      "max": [
+        0.9102688431739807,
+        0.9780770540237427
+      ],
+      "min": [
+        0.08998972177505493,
+        0.13796260952949524
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5125,
+      "count": 4860,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 42168,
+      "componentType": 5126,
+      "count": 117,
+      "max": [
+        9.799649238586426,
+        310.5860595703125,
+        10.402323722839355
+      ],
+      "min": [
+        -8.405131340026855,
+        -8.854842185974121,
+        -7.991113662719727
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 43572,
+      "componentType": 5126,
+      "count": 117,
+      "max": [
+        0.9999991655349731,
+        0.0649709403514862,
+        0.9999991655349731
+      ],
+      "min": [
+        -0.9999991655349731,
+        -0.16002175211906433,
+        -0.9999991655349731
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 28112,
+      "componentType": 5126,
+      "count": 117,
+      "max": [
+        0.15836523473262787,
+        -0.9863378405570984,
+        0.15989577770233154,
+        1.0
+      ],
+      "min": [
+        -0.158365398645401,
+        -0.9999992251396179,
+        -0.16002166271209717,
+        1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 28112,
+      "componentType": 5126,
+      "count": 117,
+      "max": [
+        0.988290011882782,
+        0.11701364815235138
+      ],
+      "min": [
+        0.005789999850094318,
+        5.057008456788026e-05
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 19440,
+      "componentType": 5125,
+      "count": 576,
+      "type": "SCALAR"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "gelmi.com.br (https://sketchfab.com/rodrigogelmi)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/arabic-palmtree-d76f0654b92d4cf994b528555525219b",
+      "title": "Arabic Palmtree"
+    },
+    "generator": "Sketchfab-12.66.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 21744,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 29048,
+      "byteOffset": 21744,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 44976,
+      "byteOffset": 50792,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 29984,
+      "byteOffset": 95768,
+      "byteStride": 16,
+      "name": "floatBufferViews",
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 125752,
+      "uri": "scene.bin"
+    }
+  ],
+  "extensionsRequired": [
+    "KHR_materials_pbrSpecularGlossiness"
+  ],
+  "extensionsUsed": [
+    "KHR_materials_pbrSpecularGlossiness"
+  ],
+  "images": [
+    {
+      "uri": "textures/Palmtree-leaf_diffuse.png"
+    },
+    {
+      "uri": "textures/Palmtree-leaf_normal.png"
+    },
+    {
+      "uri": "textures/Palmtree-Trunk_diffuse.jpeg"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_pbrSpecularGlossiness": {
+          "diffuseFactor": [
+            0.9927782743252528,
+            0.9927782743252528,
+            0.9927782743252528,
+            1.0
+          ],
+          "diffuseTexture": {
+            "index": 0
+          },
+          "glossinessFactor": 0.7125218126212234,
+          "specularFactor": [
+            0.17195489727547442,
+            0.17195489727547442,
+            0.17195489727547442
+          ]
+        }
+      },
+      "name": "Palmtree-leaf",
+      "normalTexture": {
+        "index": 1
+      }
+    },
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_pbrSpecularGlossiness": {
+          "diffuseFactor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "diffuseTexture": {
+            "index": 2
+          },
+          "glossinessFactor": 0.0,
+          "specularFactor": [
+            0.05,
+            0.05,
+            0.05
+          ]
+        }
+      },
+      "name": "Palmtree-Trunk",
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "PALM_Palmtree-leaf_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TANGENT": 2,
+            "TEXCOORD_0": 3,
+            "TEXCOORD_1": 4
+          },
+          "indices": 5,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "PALM_Palmtree-Trunk_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 7,
+            "POSITION": 6,
+            "TANGENT": 8,
+            "TEXCOORD_0": 9
+          },
+          "indices": 10,
+          "material": 1,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        1.0,
+        -1.6081226229577292e-16,
+        -3.5707495248565405e-32,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        -1.0,
+        0.0,
+        1.6081226229577292e-16,
+        1.0,
+        2.220446049250313e-16,
+        0.0,
+        -3.35009797680641e-14,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "7c000985ee4b4f60a700e16ba79aaf98.fbx"
+    },
+    {
+      "children": [
+        3,
+        6,
+        8
+      ],
+      "name": "RootNode"
+    },
+    {
+      "children": [
+        4,
+        5
+      ],
+      "name": "PALM"
+    },
+    {
+      "mesh": 0,
+      "name": "PALM_Palmtree-leaf_0"
+    },
+    {
+      "mesh": 1,
+      "name": "PALM_Palmtree-Trunk_0"
+    },
+    {
+      "children": [
+        7
+      ],
+      "matrix": [
+        -0.9355659678477375,
+        -0.1969663830558075,
+        -0.2931220970023224,
+        0.0,
+        -0.18991792311104377,
+        0.9803890696121097,
+        -0.05261610652917589,
+        0.0,
+        0.2977373041563882,
+        0.006443301251286868,
+        -0.9546260951716494,
+        0.0,
+        1267.0941162109375,
+        502.6741943359375,
+        384.96575927734375,
+        1.0
+      ],
+      "name": "Camera"
+    },
+    {
+      "name": "Object_7"
+    },
+    {
+      "children": [
+        9
+      ],
+      "matrix": [
+        0.9400483151585918,
+        0.009602648489929505,
+        0.3409060784284605,
+        0.0,
+        -0.2776895945497506,
+        0.6018496597397005,
+        0.7487759852919977,
+        0.0,
+        -0.19798397472090495,
+        -0.7985516741033016,
+        0.5684343141828496,
+        0.0,
+        -506.72796630859375,
+        1179.1129150390625,
+        1366.3665771484375,
+        1.0
+      ],
+      "name": "Directional Light"
+    },
+    {
+      "children": [
+        10
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        1.0,
+        0.0,
+        0.0,
+        -1.0,
+        2.220446049250313e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Object_9"
+    },
+    {
+      "name": "Object_10"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ]
+}

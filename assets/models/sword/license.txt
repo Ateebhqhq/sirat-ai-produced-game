@@ -1,0 +1,11 @@
+Model Information:
+* title:	Arabic Saber
+* source:	https://sketchfab.com/3d-models/arabic-saber-1cf8c2e3038d47e1af5b8d85ff1e0e4b
+* author:	fly4xy (https://sketchfab.com/4xy)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Arabic Saber" (https://sketchfab.com/3d-models/arabic-saber-1cf8c2e3038d47e1af5b8d85ff1e0e4b) by fly4xy (https://sketchfab.com/4xy) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

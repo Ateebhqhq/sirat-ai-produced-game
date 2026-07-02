@@ -1,0 +1,11 @@
+Model Information:
+* title:	Arabic Palmtree
+* source:	https://sketchfab.com/3d-models/arabic-palmtree-d76f0654b92d4cf994b528555525219b
+* author:	gelmi.com.br (https://sketchfab.com/rodrigogelmi)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Arabic Palmtree" (https://sketchfab.com/3d-models/arabic-palmtree-d76f0654b92d4cf994b528555525219b) by gelmi.com.br (https://sketchfab.com/rodrigogelmi) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

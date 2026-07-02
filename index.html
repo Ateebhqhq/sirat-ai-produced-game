@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sirat: The Golden Age</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- UI Overlays -->
+    <div id="damageOverlay"></div>
+    <div id="crosshair"></div>
+    <div id="toast-container"></div>
+    
+    <div id="hud">
+        <div id="minimap-container">
+            <canvas id="minimap"></canvas>
+            <div id="minimap-overlay"></div>
+        </div>
+        <div id="quest-tracker">
+            <h3>Objective</h3>
+            <p id="quest-text">Explore the Courtyard.</p>
+        </div>
+        <div id="health-container">
+            <div id="health-bar"></div>
+        </div>
+        <div id="stamina-container">
+            <div id="stamina-bar"></div>
+        </div>
+    </div>
+
+    <div id="instructions">
+        <div class="glass-panel">
+            <h1>SIRAT</h1>
+            <p>The Golden Age</p>
+            <br>
+            <p style="font-size: 14px;">Click to enter the world</p>
+            <p style="font-size: 12px; color: #aaa;">WASD = Move | Mouse = Look | V = Toggle Camera | E = Interact | TAB = Journal</p>
+        </div>
+    </div>
+
+    <!-- UI Overlay for Narrative -->
+    <div id="ui-layer" class="hidden">
+        <div id="dialogue-box" class="glass-panel">
+            <h2 id="speaker-name">Scholar Al-Kindi</h2>
+            <p id="dialogue-text">"Tariq, my student... the House of Wisdom is in grave danger. You must find the ledger before the Vizier's guards do."</p>
+            
+            <div id="choices-container">
+                <!-- Choices injected here via JS -->
+            </div>
+        </div>
+
+        <div id="stats-panel" class="glass-panel">
+            <p>Taqwa (Awareness): <span id="taqwa-score">0</span></p>
+            <p>Dunya (Worldly): <span id="dunya-score">0</span></p>
+        </div>
+    </div>
+
+    <!-- Audio System -->
+    <audio id="audio-wind" loop preload="auto" volume="0.3">
+        <!-- Using free public domain wind sound -->
+        <source src="https://actions.google.com/sounds/v1/weather/wind_howl.ogg" type="audio/ogg">
+    </audio>
+    <audio id="audio-vocals" loop preload="auto" volume="0.5">
+        <!-- Using a soothing choir tone as a placeholder for vocal track -->
+        <source src="https://actions.google.com/sounds/v1/human_voices/human_choir.ogg" type="audio/ogg">
+    </audio>
+
+    <!-- Journal / Inventory UI -->
+    <div id="journal-layer" class="hidden">
+        <div class="glass-panel" id="journal-container">
+            <h2>The Book of Knowledge (Ilm)</h2>
+            <p style="color: #aaa; margin-bottom: 20px;">Press 'TAB' to close</p>
+            <div id="journal-entries">
+                <p style="font-style: italic; color: #777;">Your journal is empty. Seek knowledge.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast-notification" class="hidden">
+        <p id="toast-text"></p>
+    </div>
+
+    <!-- Import Map for Three.js -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/",
+                "three-mesh-bvh": "https://unpkg.com/three-mesh-bvh@0.7.0/build/index.module.js"
+            }
+        }
+    </script>
+    
+    <script type="module" src="interaction.js"></script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>

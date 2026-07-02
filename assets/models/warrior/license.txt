@@ -1,0 +1,11 @@
+Model Information:
+* title:	Arabic warrior
+* source:	https://sketchfab.com/3d-models/arabic-warrior-59ad6702e2c44f6a9898882fb456779a
+* author:	MAROUANE (https://sketchfab.com/MAROUANE03)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Arabic warrior" (https://sketchfab.com/3d-models/arabic-warrior-59ad6702e2c44f6a9898882fb456779a) by MAROUANE (https://sketchfab.com/MAROUANE03) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
